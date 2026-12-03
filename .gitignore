@@ -1,0 +1,41 @@
+# Rendered audio, MIDI & video outputs
+render/
+stems/
+*.wav
+*.flac
+*.aiff
+*.ogg
+*.mp3
+!eleventh-harmonic/mvt4_the_clearing/audio/mvt4-vocal*.mp3
+*.mp4
+*.mid
+
+# Local working, reference, audition & backup directories
+_archive/
+_audit/
+_auditions/
+_references/
+_backups/
+.claude/
+
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Environment, OS & editor files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
