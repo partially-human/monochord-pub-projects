@@ -1,6 +1,6 @@
 # Monochord Compositions
 
-Two complete, multi-movement musical works written in Python for [**Monochord**](https://github.com/partially-human/monochord) — a programmatic composition, microtonal tuning, and DSP synthesis environment.
+Two complete, multi-movement musical works written in Python for [**Monochord**](https://github.com/partially-human/monochord-daw) — a programmatic composition, microtonal tuning, and DSP synthesis environment.
 
 ---
 
@@ -28,7 +28,7 @@ Twelve preludes for solo piano (`1-spectral.py` – `12-vigilia.py`) in a Romant
 
 ## How These Were Made
 
-These works were composed with [**Monochord**](https://github.com/partially-human/monochord): an AI agent (an LLM) wrote the scores as Python scripts under the direction of the project's author, who wrote the briefs, listened to every render (the agent never hears the audio), gave revision notes, and chose the final takes (and sang on *The Eleventh Harmonic*, Movement IV). No generative audio model was used—every sound is either synthesised by Monochord's native Python/NumPy engine or played back from openly licensed instrument samples. Given the same script and sample library, Monochord renders identical audio byte for byte.
+These works were composed with [**Monochord**](https://github.com/partially-human/monochord-daw): an AI agent (an LLM) wrote the scores as Python scripts under the direction of the project's author, who wrote the briefs, listened to every render (the agent never hears the audio), gave revision notes, and chose the final takes (and sang on *The Eleventh Harmonic*, Movement IV). No generative audio model was used—every sound is either synthesised by Monochord's native Python/NumPy engine or played back from openly licensed instrument samples. Given the same script and sample library, Monochord renders identical audio byte for byte.
 
 ---
 
